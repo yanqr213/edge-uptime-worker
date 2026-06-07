@@ -1,0 +1,24 @@
+name = "edge-uptime-worker"
+main = "src/index.js"
+compatibility_date = "2026-06-07"
+
+# Replace these vars before running wrangler dev or wrangler deploy.
+[vars]
+SERVICE_NAME = "Edge Uptime Worker"
+CHECK_TIMEOUT_MS = "3000"
+ENDPOINTS = '''
+[
+  {
+    "name": "Example API",
+    "url": "https://example.com/",
+    "method": "GET",
+    "expectedStatus": "200-299"
+  },
+  {
+    "name": "Example HEAD",
+    "url": "https://example.com/",
+    "method": "HEAD",
+    "expectedStatus": [200, 204, 304]
+  }
+]
+'''

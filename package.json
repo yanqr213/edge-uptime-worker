@@ -1,0 +1,24 @@
+{
+  "name": "edge-uptime-worker",
+  "version": "0.2.0",
+  "description": "A small production-ready Cloudflare Workers status page and uptime API.",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node scripts/smoke.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "uptime",
+    "status-page",
+    "status-badge",
+    "edge"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.98.0"
+  }
+}
